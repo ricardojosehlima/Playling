@@ -34,9 +34,9 @@
 window.PLAYLING_CONFIG = {
   states: {
     "aula-01": "open",
-    "aula-02": "current",
-    "aula-03": "next",
-    "aula-04": "locked",
+    "aula-02": "open",
+    "aula-03": "current",
+    "aula-04": "next",
     "ciclo-01": "locked",
     "ciclo-02": "locked",
     "ciclo-03": "locked",
